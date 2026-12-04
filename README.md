@@ -21,7 +21,7 @@ class Aqish
 {
     public $age        = 20;
     public $studying   = "Multimedia Information Technology";
-    public $location   = "Labuan, Sabah, Malaysia";
+    public $location   = "Labuan, Selangor, Sabah, Malaysia";
     public $mainStack  = ["PHP", "Laravel", "MySQL", "C++"];
     public $currently  = "Levelling up full-stack + graphics programming";
     public $funFact    = "Bug dalam kod? Itu bukan bug, itu 'feature cuy' 😎";
@@ -103,8 +103,8 @@ class Aqish
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:balqisinsyiraah05@gmail.com.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/balqiisinsyiraah)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:balqisinsyiraah05@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/balqiis-insyiraah)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/aqhise)
 
 </div>
