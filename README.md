@@ -73,7 +73,7 @@ class Aqish
 | 🛹 **Skate Night Courier** | 3D game built from scratch for a Computer Graphics assignment. *Game 3D untuk tugasan grafik komputer.* | `C++` `OpenGL` `freeglut` |
 | 📋 **Project Management System** | Track projects, tasks, and progress. *Sistem pengurusan projek.* | `PHP` `MySQL` |
 
-> 📌 Tambah link repo untuk setiap projek: `[Project Name](https://github.com/USERNAME/repo-name)`
+> 📌  `Project Name](https://malqiis.github.io/myweb/)`
 
 ---
 
@@ -109,4 +109,4 @@ class Aqish
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9c,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9c,50:203a43,100:F568F7&height=100&section=footer" width="100%" alt="footer"/>
