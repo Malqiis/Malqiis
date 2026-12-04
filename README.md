@@ -109,4 +109,4 @@ class Aqish
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9c,50:203a43,100:F250D4&height=100&section=footer" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F250D4,50:203a43,100:F250D4&height=100&section=footer" width="100%" alt="footer"/>
