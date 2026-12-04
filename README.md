@@ -62,7 +62,7 @@ class Aqish
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-malqiis.github.io%2Fmyweb-F250D4?style=for-the-badge&logo=githubpages&logoColor=white)](https://malqiis.github.io/myweb/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-malqiis.github.io%2Fmyweb-F250D4?style=for-the-badge&logo=githubpages&logoColor=white)](https://malqiis.github.io)
 
 </div>
 
