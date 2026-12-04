@@ -6,7 +6,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F0F051&center=true&vCenter=true&width=600&lines=%3E+Building+web+apps+with+PHP+%26+Laravel;%3E+Exploring+3D+graphics+with+C%2B%2B+%26+OpenGL;%3E+Multimedia+IT+student%2C+20+y%2Fo;%3E+Always+learning%2C+always+shipping)](https://git.io/typing-svg)
 
-![Profile Views](https://komarev.com/ghpvc/?username=USERNAME&color=E3E366&style=for-the-badge&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=USERNAME&color=F0F051&style=for-the-badge&label=PROFILE+VIEWS)
 
 </div>
 
