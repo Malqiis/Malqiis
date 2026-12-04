@@ -1,18 +1,18 @@
-<!-- GANTI SEMUA "USERNAME" DENGAN GITHUB USERNAME AWAK -->
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F250D4,50:203a43,100:F0F051&height=200&section=header&text=Hi%2C%20I'm%20Aqish&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Multimedia%20IT%20Student%20%7C%20Web%20Developer&descAlignY=58&descSize=18" width="100%" alt="header"/>
-
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F0F051&center=true&vCenter=true&width=600&lines=%3E+Building+web+apps+with+PHP+%26+Laravel;%3E+Exploring+3D+graphics+with+C%2B%2B+%26+OpenGL;%3E+Multimedia+IT+student%2C+20+y%2Fo;%3E+Always+learning%2C+always+shipping)](https://git.io/typing-svg)
+<img src="assets/header.svg" width="100%" alt="Hi, I'm Aqish: Multimedia IT Student and Web Developer" />
 
-![Profile Views](https://komarev.com/ghpvc/?username=USERNAME&color=F250D4&style=for-the-badge&label=PROFILE+VIEWS)
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=malqiis&color=F250D4&style=for-the-badge&label=PROFILE+VIEWS)
 
 </div>
 
----
+<br/>
 
-## 👾 About Me / Tentang Saya
+<img src="assets/sec-about.svg" width="100%" alt="About Me / Tentang Saya" />
+
+<br/>
 
 ```php
 <?php
@@ -37,76 +37,72 @@ class Aqish
 
 🇲🇾 **BM:** Saya pelajar Teknologi Maklumat Multimedia berumur 20 tahun. Saya suka bina sistem yang betul-betul berguna, dari sistem tempahan sampai game 3D. Saya minat bahagian backend dan juga visual.
 
----
+<img src="assets/now.svg" width="100%" alt="Studying Multimedia IT. Main stack PHP, Laravel, MySQL, C++. Looking for internship and collab." />
 
-## 🛠️ Tech Stack
+<br/><br/>
 
-**Web & Backend**
+<img src="assets/sec-stack.svg" width="100%" alt="Tech Stack" />
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+<br/>
 
-**Graphics & Programming**
+<img src="assets/stack.svg" width="100%" alt="Web and backend: PHP, Laravel, MySQL, JavaScript, HTML5, CSS3. Multimedia and design: Blender, Photoshop, Illustrator, Premiere Pro, After Effects, Figma, Canva. Graphics and programming: C++, OpenGL. Tools: Git, GitHub, VS Code, XAMPP." />
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=for-the-badge&logo=opengl&logoColor=white)
+<br/><br/>
 
-**Tools**
+<img src="assets/sec-projects.svg" width="100%" alt="Featured Projects" />
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+<br/>
 
----
+<img src="assets/featured.svg" width="100%" alt="Meeting Room Reservation System: booking and management with role-based access. Laravel, MySQL." />
 
-## 🚀 Featured Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| 🏢 **Meeting Room Reservation System** | Booking & management system with role-based access (admin / user). *Sistem tempahan bilik mesyuarat.* | `Laravel` `MySQL` |
-| 🛹 **Skate Night Courier** | 3D game built from scratch for a Computer Graphics assignment. *Game 3D untuk tugasan grafik komputer.* | `C++` `OpenGL` `freeglut` |
-| 📋 **Project Management System** | Track projects, tasks, and progress. *Sistem pengurusan projek.* | `PHP` `MySQL` |
-
-> 📌  `Project Name (https://malqiis.github.io/myweb/)`
-
----
-
-## 📊 GitHub Stats
+<p>
+<img src="assets/card-skate.svg" width="49.5%" alt="Skate Night Courier: 3D game in C++ and OpenGL" />
+<img src="assets/card-pms.svg" width="49.5%" alt="Project Management System: PHP and MySQL" />
+</p>
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117" alt="stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=radical&hide_border=true&bg_color=0d1117" alt="top langs"/>
-
-<img src="https://streak-stats.demolab.com/?user=USERNAME&theme=radical&hide_border=true&background=0d1117" alt="streak"/>
+[![Portfolio](https://img.shields.io/badge/Portfolio-malqiis.github.io%2Fmyweb-F250D4?style=for-the-badge&logo=githubpages&logoColor=white)](https://malqiis.github.io/myweb/)
 
 </div>
 
----
+<br/>
 
-## 🎯 Currently / Sedang Buat
+<img src="assets/sec-stats.svg" width="100%" alt="GitHub Stats" />
 
-- 🔭 Building more full-stack projects with **Laravel**
-- 🎮 Improving my **C++ / OpenGL** skills
-- 🌱 Learning clean code, Git workflow, and deployment
-- 🤝 Open to **internship** & **collaboration**
-
----
-
-## 📫 Let's Connect
+<br/>
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:balqisinsyiraah05@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/balqiis-insyiraah)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/aqhise)
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=malqiis&show_icons=true&hide_border=true&bg_color=160a1d&title_color=F250D4&text_color=FFEAF8&icon_color=FF8FD8" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=malqiis&layout=compact&hide_border=true&bg_color=160a1d&title_color=F250D4&text_color=FFEAF8" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com/?user=malqiis&hide_border=true&background=160a1d&ring=F250D4&fire=FF8FD8&currStreakNum=FFEAF8&sideNums=FFEAF8&currStreakLabel=F250D4&sideLabels=FF8FD8&dates=C9A6C0" alt="GitHub streak" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F250D4,50:203a43,100:F250D4&height=100&section=footer" width="100%" alt="footer"/>
+<br/>
+
+<img src="assets/sec-now.svg" width="100%" alt="Currently / Sedang Buat" />
+
+<br/>
+
+<img src="assets/now-rows.svg" width="100%" alt="Building full-stack projects with Laravel. Improving C++ and OpenGL. Learning clean code, Git workflow and deployment. Open to internship and collaboration." />
+
+<br/><br/>
+
+<div align="center">
+
+<img src="assets/connect.svg" width="100%" alt="Let's make something cool. Internship, collab and challenging projects." />
+
+<br/>
+
+[![Email](https://img.shields.io/badge/Email-F250D4?style=for-the-badge&logo=gmail&logoColor=white)](mailto:balqisinsyiraah05@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-C77DFF?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/balqiis-insyiraah)
+[![Instagram](https://img.shields.io/badge/Instagram-FF6BA8?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/aqhise)
+
+<br/>
+
+<img src="assets/footer.svg" width="100%" alt="Code, Design, Create" />
+
+</div>
