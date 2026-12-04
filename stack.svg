@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="306" viewBox="0 0 1000 306" fill="none" role="img">
+<defs>
+
+<linearGradient id="grad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C77DFF"/><stop offset="0.5" stop-color="#F250D4"/><stop offset="1" stop-color="#FF6BA8"/></linearGradient>
+<linearGradient id="bgg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12071a"/><stop offset="1" stop-color="#2d0b33"/></linearGradient>
+
+</defs>
+<rect width="1000" height="306" rx="20" fill="#160a1d"/><rect x="0.5" y="0.5" width="999" height="305" rx="19.5" stroke="#fff" stroke-opacity="0.08"/><rect x="36" y="34.0" width="4" height="16" rx="2" fill="#F250D4"/>
+<text x="52" y="46.0" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono','Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',monospace" font-size="11" letter-spacing="1.6" font-weight="700" fill="#F250D4">WEB &amp; BACKEND</text>
+<g><rect x="252.0" y="26" width="57.7" height="32" rx="16" fill="#F250D4" fill-opacity="0.12" stroke="#F250D4" stroke-opacity="0.55"/>
+<circle cx="269.0" cy="42.0" r="4.5" fill="#F250D4"/>
+<text x="282.0" y="46.6" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono','Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',monospace" font-size="13" fill="#FFEAF8">PHP</text></g>
+<g><rect x="319.7" y="26" width="89.3" height="32" rx="16" fill="#FF8FD8" fill-opacity="0.12" stroke="#FF8FD8" stroke-opacity="0.55"/>
+<circle cx="336.7" cy="42.0" r="4.5" fill="#FF8FD8"/>
+<text x="349.7" y="46.6" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono','Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',monospace" font-size="13" fill="#FFEAF8">Laravel</text></g>
+<g><rect x="419.0" y="26" width="73.5" height="32" rx="16" fill="#FF6BA8" fill-opacity="0.12" stroke="#FF6BA8" stroke-opacity="0.55"/>
+<circle cx="436.0" cy="42.0" r="4.5" fill="#FF6BA8"/>
+<text x="449.0" y="46.6" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono','Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',monospace" font-size="13" fill="#FFEAF8">MySQL</text></g>
+<g><rect x="502.5" y="26" width="113.0" height="32" rx="16" fill="#C77DFF" fill-opacity="0.12" stroke="#C77DFF" stroke-opacity="0.55"/>
+<circle cx="519.5" cy="42.0" r="4.5" fill="#C77DFF"/>
+<text x="532.5" y="46.6" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono','Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',monospace" font-size="13" fill="#FFEAF8">JavaScript</text></g>
+<g><rect x="625.5" y="26" width="73.5" height="32" rx="16" fill="#FFC2E8" fill-opacity="0.12" stroke="#FFC2E8" stroke-opacity="0.55"/>
+<circle cx="642.5" cy="42.0" r="4.5" fill="#FFC2E8"/>
+<text x="655.5" y="46.6" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono','Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',monospace" font-size="13" fill="#FFEAF8">HTML5</text></g>
+<g><rect x="709.0" y="26" width="65.6" height="32" rx="16" fill="#F250D4" fill-opacity="0.12" stroke="#F250D4" stroke-opacity="0.55"/>
+<circle cx="726.0" cy="42.0" r="4.5" fill="#F250D4"/>
+<text x="739.0" y="46.6" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono','Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',monospace" font-size="13" fill="#FFEAF8">CSS3</text></g>
+<path d="M36 72H964" stroke="#fff" stroke-opacity="0.06"/>
+<rect x="36" y="115.0" width="4" height="16" rx="2" fill="#FF8FD8"/>
+<text x="52" y="127.0" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono','Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',monospace" font-size="11" letter-spacing="1.6" font-weight="700" fill="#FF8FD8">MULTIMEDIA &amp; DESIGN</text>
+<g><rect x="252.0" y="86" width="89.3" height="32" rx="16" fill="#FF8FD8" fill-opacity="0.12" stroke="#FF8FD8" stroke-opacity="0.55"/>
+<circle cx="269.0" cy="102.0" r="4.5" fill="#FF8FD8"/>
+<text x="282.0" y="106.6" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono','Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',monospace" font-size="13" fill="#FFEAF8">Blender</text></g>
+<g><rect x="351.3" y="86" width="105.1" height="32" rx="16" fill="#FF6BA8" fill-opacity="0.12" stroke="#FF6BA8" stroke-opacity="0.55"/>
+<circle cx="368.3" cy="102.0" r="4.5" fill="#FF6BA8"/>
+<text x="381.3" y="106.6" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono','Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',monospace" font-size="13" fill="#FFEAF8">Photoshop</text></g>
+<g><rect x="466.4" y="86" width="120.9" height="32" rx="16" fill="#C77DFF" fill-opacity="0.12" stroke="#C77DFF" stroke-opacity="0.55"/>
+<circle cx="483.4" cy="102.0" r="4.5" fill="#C77DFF"/>
+<text x="496.4" y="106.6" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono','Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',monospace" font-size="13" fill="#FFEAF8">Illustrator</text></g>
+<g><rect x="597.3" y="86" width="128.8" height="32" rx="16" fill="#FFC2E8" fill-opacity="0.12" stroke="#FFC2E8" stroke-opacity="0.55"/>
+<circle cx="614.3" cy="102.0" r="4.5" fill="#FFC2E8"/>
+<text x="627.3" y="106.6" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono','Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',monospace" font-size="13" fill="#FFEAF8">Premiere Pro</text></g>
+<g><rect x="736.1" y="86" width="136.7" height="32" rx="16" fill="#F250D4" fill-opacity="0.12" stroke="#F250D4" stroke-opacity="0.55"/>
+<circle cx="753.1" cy="102.0" r="4.5" fill="#F250D4"/>
+<text x="766.1" y="106.6" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono','Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',monospace" font-size="13" fill="#FFEAF8">After Effects</text></g>
+<g><rect x="882.8" y="86" width="73.5" height="32" rx="16" fill="#FF8FD8" fill-opacity="0.12" stroke="#FF8FD8" stroke-opacity="0.55"/>
+<circle cx="899.8" cy="102.0" r="4.5" fill="#FF8FD8"/>
+<text x="912.8" y="106.6" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono','Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',monospace" font-size="13" fill="#FFEAF8">Figma</text></g>
+<g><rect x="252.0" y="128" width="73.5" height="32" rx="16" fill="#FF6BA8" fill-opacity="0.12" stroke="#FF6BA8" stroke-opacity="0.55"/>
+<circle cx="269.0" cy="144.0" r="4.5" fill="#FF6BA8"/>
+<text x="282.0" y="148.6" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono','Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',monospace" font-size="13" fill="#FFEAF8">Canva</text></g>
+<path d="M36 174H964" stroke="#fff" stroke-opacity="0.06"/>
+<rect x="36" y="196.0" width="4" height="16" rx="2" fill="#FF6BA8"/>
+<text x="52" y="208.0" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono','Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',monospace" font-size="11" letter-spacing="1.6" font-weight="700" fill="#FF6BA8">GRAPHICS &amp; PROGRAMMING</text>
+<g><rect x="252.0" y="188" width="57.7" height="32" rx="16" fill="#FF6BA8" fill-opacity="0.12" stroke="#FF6BA8" stroke-opacity="0.55"/>
+<circle cx="269.0" cy="204.0" r="4.5" fill="#FF6BA8"/>
+<text x="282.0" y="208.6" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono','Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',monospace" font-size="13" fill="#FFEAF8">C++</text></g>
+<g><rect x="319.7" y="188" width="81.4" height="32" rx="16" fill="#C77DFF" fill-opacity="0.12" stroke="#C77DFF" stroke-opacity="0.55"/>
+<circle cx="336.7" cy="204.0" r="4.5" fill="#C77DFF"/>
+<text x="349.7" y="208.6" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono','Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',monospace" font-size="13" fill="#FFEAF8">OpenGL</text></g>
+<path d="M36 234H964" stroke="#fff" stroke-opacity="0.06"/>
+<rect x="36" y="256.0" width="4" height="16" rx="2" fill="#C77DFF"/>
+<text x="52" y="268.0" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono','Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',monospace" font-size="11" letter-spacing="1.6" font-weight="700" fill="#C77DFF">TOOLS</text>
+<g><rect x="252.0" y="248" width="57.7" height="32" rx="16" fill="#C77DFF" fill-opacity="0.12" stroke="#C77DFF" stroke-opacity="0.55"/>
+<circle cx="269.0" cy="264.0" r="4.5" fill="#C77DFF"/>
+<text x="282.0" y="268.6" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono','Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',monospace" font-size="13" fill="#FFEAF8">Git</text></g>
+<g><rect x="319.7" y="248" width="81.4" height="32" rx="16" fill="#FFC2E8" fill-opacity="0.12" stroke="#FFC2E8" stroke-opacity="0.55"/>
+<circle cx="336.7" cy="264.0" r="4.5" fill="#FFC2E8"/>
+<text x="349.7" y="268.6" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono','Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',monospace" font-size="13" fill="#FFEAF8">GitHub</text></g>
+<g><rect x="411.1" y="248" width="89.3" height="32" rx="16" fill="#F250D4" fill-opacity="0.12" stroke="#F250D4" stroke-opacity="0.55"/>
+<circle cx="428.1" cy="264.0" r="4.5" fill="#F250D4"/>
+<text x="441.1" y="268.6" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono','Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',monospace" font-size="13" fill="#FFEAF8">VS Code</text></g>
+<g><rect x="510.4" y="248" width="73.5" height="32" rx="16" fill="#FF8FD8" fill-opacity="0.12" stroke="#FF8FD8" stroke-opacity="0.55"/>
+<circle cx="527.4" cy="264.0" r="4.5" fill="#FF8FD8"/>
+<text x="540.4" y="268.6" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono','Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',monospace" font-size="13" fill="#FFEAF8">XAMPP</text></g>
+
+</svg>

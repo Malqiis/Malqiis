@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="72" viewBox="0 0 1000 72" fill="none" role="img">
+<defs>
+
+<linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F250D4"/><stop offset="1" stop-color="#FF6BA8"/></linearGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F250D4" stop-opacity="0"/><stop offset="0.5" stop-color="#FF6BA8"/><stop offset="1" stop-color="#F250D4" stop-opacity="0"/></linearGradient>
+<clipPath id="r"><rect width="1000" height="72" rx="16"/></clipPath>
+<radialGradient id="glow" cx="0" cy="0.5" r="0.6"><stop offset="0" stop-color="#F250D4" stop-opacity="0.3"/><stop offset="1" stop-color="#F250D4" stop-opacity="0"/></radialGradient>
+</defs>
+
+<g clip-path="url(#r)"><rect width="1000" height="72" fill="#160a1d"/><rect width="1000" height="72" fill="url(#glow)"/>
+<rect x="-300" y="69" width="300" height="3" fill="url(#shine)"><animate attributeName="x" values="-300;1000" dur="4.5s" repeatCount="indefinite"/></rect></g>
+<rect x="0.5" y="0.5" width="999" height="71" rx="15.5" stroke="#fff" stroke-opacity="0.08"/>
+<rect x="22" y="20" width="4" height="32" rx="2" fill="url(#sg)"/>
+<text x="44" y="46" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono','Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',monospace" font-size="14" fill="#F250D4" font-weight="700">05</text>
+<text x="82" y="45" font-family="Inter,'Segoe UI',system-ui,-apple-system,Helvetica,Arial,'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif" font-size="26" font-weight="800" fill="#FFEAF8">Currently · Sedang Buat</text>
+<g transform="translate(810 36) scale(0.9)"><path d="M0 -10L2.6 -2.6L10 0L2.6 2.6L0 10L-2.6 2.6L-10 0L-2.6 -2.6Z" fill="#FFC2E8"><animate attributeName="opacity" values="0.2;1;0.2" dur="4.4s" begin="2.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="scale" values="0.7;1.1;0.7" dur="4.4s" begin="2.0s" repeatCount="indefinite"/></path></g>
+<text x="974" y="42" text-anchor="end" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono','Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',monospace" font-size="13" fill="#8A6B84">// right now</text>
+</svg>
