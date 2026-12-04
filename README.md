@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Hi, I'm Aqish: Multimedia IT Student and Web Developer" />
+<img src="header.svg" width="100%" alt="Hi, I'm Aqish: Multimedia IT Student and Web Developer" />
 
 <br/>
 
@@ -10,7 +10,7 @@
 
 <br/>
 
-<img src="assets/sec-about.svg" width="100%" alt="About Me / Tentang Saya" />
+<img src="sec-about.svg" width="100%" alt="About Me / Tentang Saya" />
 
 <br/>
 
@@ -33,31 +33,31 @@ class Aqish
 }
 ```
 
-🇬🇧 **EN:** I'm a 20-year-old Multimedia IT student who loves turning ideas into working systems, from booking and management systems to 3D games. I enjoy both the backend logic and the visual side of things.
+**EN:** I'm a 20-year-old Multimedia IT student who loves turning ideas into working systems, from booking and management systems to 3D games. I enjoy both the backend logic and the visual side of things.
 
-🇲🇾 **BM:** Saya pelajar Teknologi Maklumat Multimedia berumur 20 tahun. Saya suka bina sistem yang betul-betul berguna, dari sistem tempahan sampai game 3D. Saya minat bahagian backend dan juga visual.
+**BM:** Saya pelajar Teknologi Maklumat Multimedia berumur 20 tahun. Saya suka bina sistem yang betul-betul berguna, dari sistem tempahan sampai game 3D. Saya minat bahagian backend dan juga visual.
 
-<img src="assets/now.svg" width="100%" alt="Studying Multimedia IT. Main stack PHP, Laravel, MySQL, C++. Looking for internship and collab." />
-
-<br/><br/>
-
-<img src="assets/sec-stack.svg" width="100%" alt="Tech Stack" />
-
-<br/>
-
-<img src="assets/stack.svg" width="100%" alt="Web and backend: PHP, Laravel, MySQL, JavaScript, HTML5, CSS3. Multimedia and design: Blender, Photoshop, Illustrator, Premiere Pro, After Effects, Figma, Canva. Graphics and programming: C++, OpenGL. Tools: Git, GitHub, VS Code, XAMPP." />
+<img src="now.svg" width="100%" alt="Studying Multimedia IT. Main stack PHP, Laravel, MySQL, C++. Looking for internship and collab." />
 
 <br/><br/>
 
-<img src="assets/sec-projects.svg" width="100%" alt="Featured Projects" />
+<img src="sec-stack.svg" width="100%" alt="Tech Stack" />
 
 <br/>
 
-<img src="assets/featured.svg" width="100%" alt="Meeting Room Reservation System: booking and management with role-based access. Laravel, MySQL." />
+<img src="stack.svg" width="100%" alt="Web and backend: PHP, Laravel, MySQL, JavaScript, HTML5, CSS3. Multimedia and design: Blender, Photoshop, Illustrator, Premiere Pro, After Effects, Figma, Canva. Graphics and programming: C++, OpenGL. Tools: Git, GitHub, VS Code, XAMPP." />
+
+<br/><br/>
+
+<img src="sec-projects.svg" width="100%" alt="Featured Projects" />
+
+<br/>
+
+<img src="featured.svg" width="100%" alt="Meeting Room Reservation System: booking and management with role-based access. Laravel, MySQL." />
 
 <p>
-<img src="assets/card-skate.svg" width="49.5%" alt="Skate Night Courier: 3D game in C++ and OpenGL" />
-<img src="assets/card-pms.svg" width="49.5%" alt="Project Management System: PHP and MySQL" />
+<img src="card-skate.svg" width="49.5%" alt="Skate Night Courier: 3D game in C++ and OpenGL" />
+<img src="card-pms.svg" width="49.5%" alt="Project Management System: PHP and MySQL" />
 </p>
 
 <div align="center">
@@ -68,7 +68,7 @@ class Aqish
 
 <br/>
 
-<img src="assets/sec-stats.svg" width="100%" alt="GitHub Stats" />
+<img src="sec-stats.svg" width="100%" alt="GitHub Stats" />
 
 <br/>
 
@@ -83,17 +83,17 @@ class Aqish
 
 <br/>
 
-<img src="assets/sec-now.svg" width="100%" alt="Currently / Sedang Buat" />
+<img src="sec-now.svg" width="100%" alt="Currently / Sedang Buat" />
 
 <br/>
 
-<img src="assets/now-rows.svg" width="100%" alt="Building full-stack projects with Laravel. Improving C++ and OpenGL. Learning clean code, Git workflow and deployment. Open to internship and collaboration." />
+<img src="now-rows.svg" width="100%" alt="Building full-stack projects with Laravel. Improving C++ and OpenGL. Learning clean code, Git workflow and deployment. Open to internship and collaboration." />
 
 <br/><br/>
 
 <div align="center">
 
-<img src="assets/connect.svg" width="100%" alt="Let's make something cool. Internship, collab and challenging projects." />
+<img src="connect.svg" width="100%" alt="Let's make something cool. Internship, collab and challenging projects." />
 
 <br/>
 
@@ -103,6 +103,6 @@ class Aqish
 
 <br/>
 
-<img src="assets/footer.svg" width="100%" alt="Code, Design, Create" />
+<img src="footer.svg" width="100%" alt="Code, Design, Create" />
 
 </div>
