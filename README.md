@@ -1,6 +1,6 @@
 <!-- GANTI SEMUA "USERNAME" DENGAN GITHUB USERNAME AWAK -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00ff9c&height=200&section=header&text=Hi%2C%20I'm%20Hafiz&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Multimedia%20IT%20Student%20%7C%20Web%20Developer&descAlignY=58&descSize=18" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00ff9c&height=200&section=header&text=Hi%2C%20I'm%20Aqish Bittersweet &fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Multimedia%20IT%20Student%20%7C%20Web%20Developer&descAlignY=58&descSize=18" width="100%" alt="header"/>
 
 <div align="center">
 
